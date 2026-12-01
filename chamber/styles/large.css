@@ -155,3 +155,72 @@
     margin: 15px;
  }
 }
+/* DISCOVER PAGE - TABLET */
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+
+    .discover-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+}
+
+/* DISCOVER PAGE - DESKTOP */
+
+@media screen and (min-width: 1025px) {
+
+    .discover-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "museum palace igun"
+            "museum emotan zoo"
+            "holy kada art";
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    .discover-card:nth-child(1) {
+    grid-area: museum;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: palace;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: emotan;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: holy;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: igun;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: zoo;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: kada;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: art;
+}
+.discover-card img {
+    transition: transform 0.3s ease;
+}
+
+.discover-card img:hover {
+    transform: scale(1.05);
+}
+
+
+}
