@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta name="author" content="Abubakar Kelvin">
+        <meta name="description" content="Book an appointment with Kelvin Cuts for professional haircuts, beard grooming, and mobile barber services.">
+
+        <meta property="og:title" content="Kelvin Cuts | Book an Appointment">
+        <meta property="og:description" content="Schedule your next visit with Kelvin Cuts for expert haircuts, beard grooming, and mobile barber services.">
+        <meta property="og:type" content="website">
+
+        <title>Kelvin Cuts | Book an Appointment</title>
+
+        <link rel="stylesheet" href="styles/small.css">
+        <link rel="stylesheet" href="styles/large.css" media="(min-width: 768px)">
+
+        <script src="scripts/navigation.js" defer></script>
+        <script type="module" src="scripts/booking.js"></script>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="header-container">
+                <a href="index.html">
+                    <img src="images/kelvincut.png" alt="Kelvin Cuts logo">
+                </a>
+
+                <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+                    ☰
+                </button>
+
+                <nav id="primary-nav">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="booking.html" aria-current="page">Book an Appointment</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="booking-intro">
+                <h1>Book an Appointment</h1>
+                <p>Schedule your next visit with Kelvin Cuts for expert haircuts, beard grooming, and mobile barber services.</p>
+            </section>
+
+            <section class="booking-form">
+                <h2>Appointment Form</h2>
+                <form id="appointment-form" action="thankyou.html" method="get">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="service">Select Service:</label>
+                    <select id="service" name="service" required>
+                        <option value="">--Please choose an option--</option>
+                        <option value="haircut">Haircut</option>
+                        <option value="beard-grooming">Beard Grooming</option>
+                        <option value="mobile-barber">Mobile Barber Service</option>
+                        <option value="classic-cut">Classic Cut</option>
+                        <option value="fade">Fade</option>
+                        <option value="beard-trim">Beard Trim</option>
+                        <option value="mobile-barber">Mobile Barber Service</option>
+                        <option value="hair-coloring">Hair Coloring</option>
+                        <option value="hair-styling">Hair Styling</option>
+                        <option value="shampoo-blow-dry">Shampoo and Blow Dry</option>
+                        <option value="kids-haircut">Kids Haircut</option>
+                        <option value="express-haircut">Express Haircut</option>
+                        <option value="womens-haircut">Women's Haircut</option>
+                        <option value="luxury-haircut">Luxury Haircut</option>
+                        <option value="hair-wash-treatment">Hair Wash and Treatment</option>
+                        <option value="skin-fade">Skin Fade</option>
+                        <option value="haircut-beard-combo">Haircut and Beard Combo</option>
+                        <option value="premium-grooming">Premium Grooming Package</option>
+                    </select>
+                    
+
+                    <label for="date">Preferred Date:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="time">Preferred Time:</label>
+                    <input type="time" id="time" name="time" required>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <span id="current-year"></span>&copy; Kelvin Cuts.
+            <p id="last-modified">last-modified: </p>
+        </footer>
+    </body>    
+</html>

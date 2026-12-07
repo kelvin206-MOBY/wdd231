@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Classic Cut",
+        "description": "A timeless haircut that never goes out of style.",
+        "price": 2500,
+        "duration": "30 minutes"
+    },
+    {
+        "name": "Fade",
+        "description": "A modern haircut with a gradual fade from short to long.",
+        "price": 3000,
+        "duration": "45 minutes"
+    },
+    {
+        "name": "Beard Trim",
+        "description": "Keep your beard looking sharp and well-groomed.",
+        "price": 1500,
+        "duration": "20 minutes"
+    },
+    {
+        "name": "Mobile Barber Service",
+        "description": "Get a professional haircut in the comfort of your own home.",
+        "price": 10000,
+        "duration": "60 minutes"
+    },
+    {
+        "name": "Hair Coloring",
+        "description": "Add some color to your hair with our professional coloring services.",
+        "price": 8000,
+        "duration": "90 minutes"
+    },
+    {
+        "name": "Hair Styling",
+        "description": "Get a stylish haircut that suits your personality.",
+        "price": 4000,
+        "duration": "60 minutes"
+    },
+    {
+        "name": "Shampoo and Blow Dry",
+        "description": "Relax and enjoy a professional shampoo and blow dry.",
+        "price": 2000,
+        "duration": "30 minutes"
+    },
+    {
+        "name": "Kids Haircut",
+        "description": "A fun and stylish haircut for kids of all ages.",
+        "price": 2000,
+        "duration": "30 minutes"
+    },
+    {
+        "name": "Express Haircut",
+        "description": "A special haircut for people that need urgent cut.",
+        "price": 4000,
+        "duration": "30 minutes"
+    },
+    {
+        "name": "Women's Haircut",
+        "description": "A stylish haircut designed for women.",
+        "price": 3500,
+        "duration": "45 minutes"
+    },
+    {
+        "name": "Luxury Haircut",
+        "description": "A premium haircut experience with the finest attention to detail.",
+        "price": 6000,
+        "duration": "60 minutes"
+    },
+    {
+        "name": "Hair Wash and Treatment",
+        "description": "Revitalize your hair with our nourishing hair treatments.",
+        "price": 5000,
+        "duration": "60 minutes"
+    },
+    {
+        "name":"Skin Fade",
+        "description":"A modern haircut with a skin fade that blends seamlessly into the hair.",
+        "price": 3500,
+        "duration": "45 minutes"
+    },
+    {
+        "name":"Haircut and beard Combo",
+        "description":"Get a stylish haircut and a well-groomed beard in one appointment.",
+        "price": 4500,
+        "duration": "50 minutes"
+    },
+    {
+        "name":"Premium Grooming Package",
+        "description":"A complete grooming experience that includes a haircut, beard trim, and facial treatment.",
+        "price": 12000,
+        "duration": "90 minutes"
+    }
+]

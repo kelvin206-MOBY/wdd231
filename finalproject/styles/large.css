@@ -1,0 +1,44 @@
+/* Desktop layout */
+@media screen and (min-width: 768px) {
+
+    .hero {
+        padding: 150px 20px;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .benefits-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .header-container img {
+        width: 130px;
+    }
+
+    nav a {
+        font-size: 1.1rem;
+    }
+
+    #menu-button {  
+        display: none;
+    }
+
+    #primary-nav {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-direction: row;
+        padding-top: 0;
+    }
+
+    #services-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
